@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SlimFit Pro - Natural Weight Loss Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.cn/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: { fontFamily: { sans: ['Inter', 'sans-serif'] } }
+      }
+    }
+  </script>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#f0fdf4 0%,#ecfdf5 50%,#f0fdf4 100%);color:#1f2937;line-height:1.6}
+    .gradient-text{background:linear-gradient(135deg,#10b981 0%,#34d399 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .glass-card{background:rgba(255,255,255,0.8);backdrop-filter:blur(20px);border:1px solid rgba(16,185,129,0.1)}
+    .floating{animation:floating 3s ease-in-out infinite}
+    @keyframes floating{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    .fade-in{opacity:0;transform:translateY(20px);transition:all 0.8s ease-out}
+    .fade-in.visible{opacity:1;transform:translateY(0)}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
+    .animate-pulse{animation:pulse 2s infinite}
+    .feature-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(16,185,129,0.1)}
+    .contact-card{background:linear-gradient(135deg,#10b981 0%,#059669 100%)}
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 glass-card">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-xl flex items-center justify-center">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        </div>
+        <span class="text-xl font-bold gradient-text">SlimFit Pro</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#features" class="text-gray-600 hover:text-emerald-600 transition-colors font-medium">Features</a>
+        <a href="#products" class="text-gray-600 hover:text-emerald-600 transition-colors font-medium">Products</a>
+        <a href="#testimonials" class="text-gray-600 hover:text-emerald-600 transition-colors font-medium">Reviews</a>
+        <a href="#contact" class="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white px-6 py-2 rounded-full font-semibold shadow-lg hover:shadow-emerald-500/50 transition-all">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center pt-20 pb-12 px-6">
+    <div class="max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-12 items-center">
+      <div class="fade-in">
+        <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+          <span class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span>
+          Trusted by 50,000+ Customers Worldwide
+        </div>
+        <h1 class="text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+          Transform Your Body
+          <span class="gradient-text block">Naturally & Safely</span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+          Premium weight loss supplements crafted with natural ingredients. Clinically proven formula for effective, sustainable results without harmful side effects.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 hover:scale-105 transition-all inline-flex items-center gap-2">
+            Get Started Now
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="#products" class="bg-white text-emerald-600 border-2 border-emerald-500 px-8 py-4 rounded-full font-semibold hover:bg-emerald-50 transition-all inline-flex items-center gap-2">
+            View Products
+          </a>
+        </div>
+        <div class="flex items-center gap-8 mt-12">
+          <div><div class="text-3xl font-bold text-emerald-600">98%</div><div class="text-gray-500 text-sm">Satisfaction Rate</div></div>
+          <div class="w-px h-12 bg-gray-200"></div>
+          <div><div class="text-3xl font-bold text-emerald-600">30 Days</div><div class="text-gray-500 text-sm">Money Back Guarantee</div></div>
+          <div class="w-px h-12 bg-gray-200"></div>
+          <div><div class="text-3xl font-bold text-emerald-600">FDA</div><div class="text-gray-500 text-sm">Approved Facility</div></div>
+        </div>
+      </div>
+      <div class="relative flex justify-center fade-in" style="transition-delay:0.2s">
+        <div class="absolute inset-0 bg-gradient-to-br from-emerald-200 to-emerald-400 rounded-full blur-3xl opacity-30 scale-75"></div>
+        <img src="https://coze-coding-project.tos.coze.site/coze_storage_7626687311497232430/image/generate_image_c362f47d-e41c-4eaa-9d8e-85923bdadaf4.jpeg?sign=1807262840-ad74d7f845-0-52e9e9c7b00e493dac0440837d502cfea2432c3105db6d8148e4117c8c18ac61" alt="SlimFit Pro Product" class="relative w-full max-w-lg floating rounded-3xl shadow-2xl shadow-emerald-500/20">
+        <div class="absolute -bottom-4 -right-4 bg-white rounded-2xl p-4 shadow-xl">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center">
+              <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div><div class="font-bold text-gray-800">100% Natural</div><div class="text-sm text-gray-500">No Side Effects</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 fade-in">
+        <span class="inline-block bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-4">Why Choose Us</span>
+        <h2 class="text-4xl lg:text-5xl font-bold mb-4">Powerful <span class="gradient-text">Features</span></h2>
+        <p class="text-gray-600 text-lg max-w-2xl mx-auto">Discover what makes SlimFit Pro the #1 choice for sustainable weight management</p>
+        <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 to-emerald-600 rounded-full mx-auto mt-6"></div>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="glass-card rounded-3xl p-8 text-center transition-all duration-300 fade-in">
+          <div class="w-16 h-16 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
+          <h3 class="text-xl font-bold mb-3">100% Natural</h3>
+          <p class="text-gray-600">Premium botanical ingredients, no artificial additives or harmful chemicals</p>
+        </div>
+        <div class="glass-card rounded-3xl p-8 text-center transition-all duration-300 fade-in" style="transition-delay:0.1s">
+          <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-amber-600 rounded-2xl flex items-center justify-center mx-auto mb-6"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+          <h3 class="text-xl font-bold mb-3">Fast Results</h3>
+          <p class="text-gray-600">See visible results in as little as 4 weeks with consistent use</p>
+        </div>
+        <div class="glass-card rounded-3xl p-8 text-center transition-all duration-300 fade-in" style="transition-delay:0.2s">
+          <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg></div>
+          <h3 class="text-xl font-bold mb-3">Clinically Tested</h3>
+          <p class="text-gray-600">Proven efficacy through rigorous clinical trials and studies</p>
+        </div>
+        <div class="glass-card rounded-3xl p-8 text-center transition-all duration-300 fade-in" style="transition-delay:0.3s">
+          <div class="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6"><svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></div>
+          <h3 class="text-xl font-bold mb-3">Safe & Gentle</h3>
+          <p class="text-gray-600">No jitters, no crash. Gentle on your body, tough on fat</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 fade-in">
+        <span class="inline-block bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-4">Our Products</span>
+        <h2 class="text-4xl lg:text-5xl font-bold mb-4">Choose Your <span class="gradient-text">Plan</span></h2>
+        <p class="text-gray-600 text-lg max-w-2xl mx-auto">Select the package that fits your weight loss journey</p>
+        <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 to-emerald-600 rounded-full mx-auto mt-6"></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass-card rounded-3xl p-8 fade-in">
+          <div class="text-center mb-8">
+            <h3 class="text-2xl font-bold mb-2">Starter Pack</h3>
+            <p class="text-gray-500">Perfect for trying out</p>
+            <div class="mt-6"><span class="text-4xl font-bold text-emerald-600">$49</span><span class="text-gray-500">/month</span></div>
+          </div>
+          <ul class="space-y-4 mb-8">
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>1 Bottle (60 capsules)</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>Free Shipping</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>Basic Support</span></li>
+          </ul>
+          <a href="#contact" class="block w-full text-center bg-white text-emerald-600 border-2 border-emerald-500 px-6 py-3 rounded-full font-semibold hover:bg-emerald-50 transition-all">Order Now</a>
+        </div>
+        <div class="relative glass-card rounded-3xl p-8 border-2 border-emerald-500 shadow-xl fade-in" style="transition-delay:0.1s">
+          <div class="absolute -top-4 left-1/2 transform -translate-x-1/2"><span class="bg-emerald-500 text-white px-4 py-1 rounded-full text-sm font-semibold">Most Popular</span></div>
+          <div class="text-center mb-8">
+            <h3 class="text-2xl font-bold mb-2">Premium Pack</h3>
+            <p class="text-gray-500">Best value for results</p>
+            <div class="mt-6"><span class="text-4xl font-bold text-emerald-600">$89</span><span class="text-gray-500">/month</span></div>
+            <div class="text-emerald-600 text-sm font-medium mt-2">Save 20%</div>
+          </div>
+          <ul class="space-y-4 mb-8">
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span><strong>3 Bottles</strong> (180 capsules)</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>Free Express Shipping</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>Personalized Diet Plan</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>Priority Support</span></li>
+          </ul>
+          <a href="#contact" class="block w-full text-center bg-gradient-to-r from-emerald-500 to-emerald-600 text-white px-6 py-3 rounded-full font-semibold shadow-lg hover:shadow-emerald-500/50 transition-all">Order Now</a>
+        </div>
+        <div class="glass-card rounded-3xl p-8 fade-in" style="transition-delay:0.2s">
+          <div class="text-center mb-8">
+            <h3 class="text-2xl font-bold mb-2">Ultimate Pack</h3>
+            <p class="text-gray-500">Maximum transformation</p>
+            <div class="mt-6"><span class="text-4xl font-bold text-emerald-600">$149</span><span class="text-gray-500">/month</span></div>
+            <div class="text-emerald-600 text-sm font-medium mt-2">Save 35%</div>
+          </div>
+          <ul class="space-y-4 mb-8">
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span><strong>6 Bottles</strong> (360 capsules)</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>Free Worldwide Shipping</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>1-on-1 Coaching</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>Monthly Check-ins</span></li>
+            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span>VIP Support 24/7</span></li>
+          </ul>
+          <a href="#contact" class="block w-full text-center bg-white text-emerald-600 border-2 border-emerald-500 px-6 py-3 rounded-full font-semibold hover:bg-emerald-50 transition-all">Order Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-24 px-6 bg-gradient-to-br from-emerald-600 to-emerald-800">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="text-center text-white fade-in"><div class="text-5xl font-bold mb-2">50K+</div><div class="text-emerald-200">Happy Customers</div></div>
+        <div class="text-center text-white fade-in" style="transition-delay:0.1s"><div class="text-5xl font-bold mb-2">98%</div><div class="text-emerald-200">Success Rate</div></div>
+        <div class="text-center text-white fade-in" style="transition-delay:0.2s"><div class="text-5xl font-bold mb-2">15+</div><div class="text-emerald-200">Countries Served</div></div>
+        <div class="text-center text-white fade-in" style="transition-delay:0.3s"><div class="text-5xl font-bold mb-2">4.9</div><div class="text-emerald-200">Average Rating</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 fade-in">
+        <span class="inline-block bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-4">Testimonials</span>
+        <h2 class="text-4xl lg:text-5xl font-bold mb-4">What Our <span class="gradient-text">Customers Say</span></h2>
+        <p class="text-gray-600 text-lg max-w-2xl mx-auto">Real results from real people</p>
+        <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 to-emerald-600 rounded-full mx-auto mt-6"></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass-card rounded-3xl p-8 fade-in">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="text-gray-600 mb-6 italic">"Lost 15 pounds in 6 weeks! The best decision I ever made. Feel more confident than ever."</p>
+          <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-full flex items-center justify-center text-white font-bold">SJ</div><div><div class="font-bold">Sarah Johnson</div><div class="text-sm text-gray-500">Los Angeles, USA</div></div></div>
+        </div>
+        <div class="glass-card rounded-3xl p-8 fade-in" style="transition-delay:0.1s">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="text-gray-600 mb-6 italic">"As a busy mom, I never had time for the gym. SlimFit Pro helped me lose the baby weight without any harsh side effects."</p>
+          <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white font-bold">MC</div><div><div class="font-bold">Maria Chen</div><div class="text-sm text-gray-500">Toronto, Canada</div></div></div>
+        </div>
+        <div class="glass-card rounded-3xl p-8 fade-in" style="transition-delay:0.2s">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="text-gray-600 mb-6 italic">"Tried so many products before, but nothing worked like this. Natural ingredients, no jitters, and real results!"</p>
+          <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">DW</div><div><div class="font-bold">David Williams</div><div class="text-sm text-gray-500">London, UK</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16 fade-in">
+        <span class="inline-block bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-4">Get In Touch</span>
+        <h2 class="text-4xl lg:text-5xl font-bold mb-4">Ready to <span class="gradient-text">Start Your Journey?</span></h2>
+        <p class="text-gray-600 text-lg max-w-2xl mx-auto">Contact us today for a free consultation</p>
+        <div class="w-24 h-1 bg-gradient-to-r from-emerald-400 to-emerald-600 rounded-full mx-auto mt-6"></div>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div class="contact-card rounded-3xl p-8 text-white shadow-2xl fade-in">
+          <h3 class="text-2xl font-bold mb-8">Contact Information</h3>
+          <div class="space-y-6">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center">
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+              </div>
+              <div><div class="text-emerald-200 text-sm">Telegram</div><a href="https://t.me/yourusername" target="_blank" class="text-xl font-semibold hover:underline">@SlimFit_Pro</a></div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center">
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              </div>
+              <div><div class="text-emerald-200 text-sm">WhatsApp / Phone</div><a href="tel:+1234567890" class="text-xl font-semibold hover:underline">+1 (234) 567-890</a></div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center">
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </div>
+              <div><div class="text-emerald-200 text-sm">Location</div><div class="text-lg font-semibold">Worldwide Shipping Available</div></div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center">
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+              </div>
+              <div><div class="text-emerald-200 text-sm">Business Hours</div><div class="text-lg font-semibold">24/7 Online Support</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card rounded-3xl p-8 fade-in" style="transition-delay:0.1s">
+          <h3 class="text-2xl font-bold mb-6">Send us a Message</h3>
+          <form id="contactForm" class="space-y-6">
+            <div><label class="block text-sm font-medium text-gray-700 mb-2">Your Name</label><input type="text" name="name" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 outline-none transition-all" placeholder="John Smith"></div>
+            <div><label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label><input type="email" name="email" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 outline-none transition-all" placeholder="john@example.com"></div>
+            <div><label class="block text-sm font-medium text-gray-700 mb-2">Interested Package</label>
+              <select name="package" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 outline-none transition-all">
+                <option value="">Select a package</option>
+                <option value="starter">Starter Pack - $49</option>
+                <option value="premium">Premium Pack - $89 (Most Popular)</option>
+                <option value="ultimate">Ultimate Pack - $149</option>
+              </select>
+            </div>
+            <div><label class="block text-sm font-medium text-gray-700 mb-2">Your Message</label><textarea name="message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 outline-none transition-all resize-none" placeholder="Tell us about your weight loss goals..."></textarea></div>
+            <button type="submit" class="w-full bg-gradient-to-r from-emerald-500 to-emerald-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-emerald-500/50 transition-all">Send Message</button>
+          </form>
+          <div id="formSuccess" class="hidden mt-6 p-4 bg-emerald-100 text-emerald-700 rounded-xl text-center font-medium">Thank you! We'll get back to you within 24 hours.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-xl flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+          </div>
+          <span class="text-xl font-bold">SlimFit Pro</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="https://t.me/yourusername" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-emerald-600 transition-colors">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+          </a>
+          <a href="https://wa.me/1234567890" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-emerald-600 transition-colors">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+        <div class="text-gray-400 text-sm">&copy; 2025 SlimFit Pro. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Form handling
+    document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const success = document.getElementById('formSuccess');
+      if (success) success.classList.remove('hidden');
+      this.reset();
+      setTimeout(() => { if (success) success.classList.add('hidden'); }, 5000);
+    });
+  </script>
+</body>
+</html>
